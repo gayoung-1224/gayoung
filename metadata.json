@@ -1,0 +1,6 @@
+{
+  "name": "다정한 북 큐레이터",
+  "description": "초등학교 5학년 학생들과 짧고 따뜻하게 대화하며, 리스트 속 5학년 권장도서 중 취향에 딱 맞는 한 권을 다정하게 추천해주는 북 큐레이터 챗봇 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
